@@ -171,7 +171,7 @@ const Contact = ({
                 />
             </div>
             <div className="basis-full md:basis-1/2 bg-light-gray py-5 px-7 order-1 md:order-2">
-                <Header additionalClasses={['!font-light !text-4xl !p-0 mb-5']}>
+                <Header additionalClasses={['font-light! text-4xl! p-0! mb-5']}>
                     {formHeaderText}
                 </Header>
                 <form

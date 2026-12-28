@@ -9,7 +9,7 @@ const ProductCard = ({ name, description, price, productImage, buttonLabel, slug
     <Card
         bordered={false}
         rounded="none"
-        additionalClasses={['!bg-transparent mb-5 cursor-pointer']}
+        additionalClasses={['bg-transparent! mb-5 cursor-pointer']}
     >
         <Link href={`/product/${encodeURIComponent(slug)}`} className="w-full image-wrapper">
             <Image
@@ -20,9 +20,9 @@ const ProductCard = ({ name, description, price, productImage, buttonLabel, slug
                 style={{ objectFit: 'cover' }}
             />
         </Link>
-        <Card.Body additionalClasses={['!px-0 !pt-3']}>
+        <Card.Body additionalClasses={['px-0! pt-3!']}>
             <Link href={`/product/${encodeURIComponent(slug)}`}>
-                <Card.Title additionalClasses={['flex justify-between !font-medium !text-2xl']}>
+                <Card.Title additionalClasses={['flex justify-between font-medium! text-2xl!']}>
                     <span>{name}</span>
                     <span>
                         $
