@@ -64,29 +64,6 @@
   resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-8.1.7.tgz#e2d5ca8930582840cfdcb2d0040df1119db662b9"
   integrity sha512-gOxeOLcQCvKeFPhzN1Z4prY+x5nHSCOPEj5Qs7VgL5LwVum2EMzh0C+cgNM02LHhSaJFIQu69LcHwF0cQqKixQ==
 
-"@babel/core@^8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.7.tgz#d82f5a0825268ec1fb07009fa17bec872e6991f8"
-  integrity sha512-H8ZCZ7iq4Gh+CMe14cf2MiA3njhQ+ko5L8fKphEsIsdAsCtM1wpaujpdWMOEcLvkzNaeDM7XTmpVR9n6eBTDAw==
-  dependencies:
-    "@babel/code-frame" "^8.1.5"
-    "@babel/generator" "^8.1.7"
-    "@babel/helper-compilation-targets" "^8.1.5"
-    "@babel/helpers" "^8.1.7"
-    "@babel/parser" "^8.1.7"
-    "@babel/template" "^8.1.5"
-    "@babel/traverse" "^8.1.7"
-    "@babel/types" "^8.1.6"
-    "@types/convert-source-map" "^2.0.0"
-    "@types/gensync" "^1.0.5"
-    convert-source-map "^2.0.0"
-    empathic "^2.0.1"
-    gensync "^1.0.0-beta.2"
-    import-meta-resolve "^4.2.0"
-    json5 "^2.2.3"
-    obug "^3.0.0"
-    verkit "^0.5.0"
-
 "@babel/core@^7.16.0", "@babel/core@^7.19.0", "@babel/core@^7.21.3":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/core/-/core-7.29.7.tgz#80c10b17248082968b57a857b91640971f2070f7"
@@ -129,13 +106,27 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/eslint-parser@^8.1.7":
+"@babel/core@^8.1.7":
   version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.7.tgz#929e7487e7af8332c6a35fb7007dbcc77b252611"
-  integrity sha512-yIpiffZ/vomatGRl2fDpc64hQoZclblHyo4V/xgW24y9oKG6D/JFBYvNYkb1FP3A2qvRm+3jlIdASnzCCWy7wg==
+  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.7.tgz#d82f5a0825268ec1fb07009fa17bec872e6991f8"
+  integrity sha512-H8ZCZ7iq4Gh+CMe14cf2MiA3njhQ+ko5L8fKphEsIsdAsCtM1wpaujpdWMOEcLvkzNaeDM7XTmpVR9n6eBTDAw==
   dependencies:
-    eslint-scope "^9.1.0"
-    eslint-visitor-keys "^5.0.0"
+    "@babel/code-frame" "^8.1.5"
+    "@babel/generator" "^8.1.7"
+    "@babel/helper-compilation-targets" "^8.1.5"
+    "@babel/helpers" "^8.1.7"
+    "@babel/parser" "^8.1.7"
+    "@babel/template" "^8.1.5"
+    "@babel/traverse" "^8.1.7"
+    "@babel/types" "^8.1.6"
+    "@types/convert-source-map" "^2.0.0"
+    "@types/gensync" "^1.0.5"
+    convert-source-map "^2.0.0"
+    empathic "^2.0.1"
+    gensync "^1.0.0-beta.2"
+    import-meta-resolve "^4.2.0"
+    json5 "^2.2.3"
+    obug "^3.0.0"
     verkit "^0.5.0"
 
 "@babel/eslint-parser@^7.16.3":
@@ -146,6 +137,15 @@
     "@nicolo-ribaudo/eslint-scope-5-internals" "5.1.1-v1"
     eslint-visitor-keys "^2.1.0"
     semver "^6.3.1"
+
+"@babel/eslint-parser@^8.1.7":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.7.tgz#929e7487e7af8332c6a35fb7007dbcc77b252611"
+  integrity sha512-yIpiffZ/vomatGRl2fDpc64hQoZclblHyo4V/xgW24y9oKG6D/JFBYvNYkb1FP3A2qvRm+3jlIdASnzCCWy7wg==
+  dependencies:
+    eslint-scope "^9.1.0"
+    eslint-visitor-keys "^5.0.0"
+    verkit "^0.5.0"
 
 "@babel/generator@^7.29.20", "@babel/generator@^7.29.21":
   version "7.29.21"
@@ -1252,18 +1252,6 @@
     "@babel/types" "^7.4.4"
     esutils "^2.0.2"
 
-"@babel/preset-react@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/preset-react/-/preset-react-8.1.5.tgz#85296de64f9ed22be837a26c36ea6c2b9c1d930d"
-  integrity sha512-4whs8EYdm1eKuhBnF1LLfbLkV3Sk10tecuZ8AsJxhThmzDkgUKwQ6xV8GneYeSDpb3gss1CgSKQz4hsenp/z5A==
-  dependencies:
-    "@babel/helper-plugin-utils" "^8.1.5"
-    "@babel/helper-validator-option" "^8.1.5"
-    "@babel/plugin-transform-react-display-name" "^8.1.5"
-    "@babel/plugin-transform-react-jsx" "^8.1.5"
-    "@babel/plugin-transform-react-jsx-development" "^8.1.5"
-    "@babel/plugin-transform-react-pure-annotations" "^8.1.5"
-
 "@babel/preset-react@^7.16.0", "@babel/preset-react@^7.18.6":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/preset-react/-/preset-react-7.29.7.tgz#2ed18366e38c2081bbf1760dc01e88fa5674eb17"
@@ -1275,6 +1263,18 @@
     "@babel/plugin-transform-react-jsx" "^7.29.7"
     "@babel/plugin-transform-react-jsx-development" "^7.29.7"
     "@babel/plugin-transform-react-pure-annotations" "^7.29.7"
+
+"@babel/preset-react@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/preset-react/-/preset-react-8.1.5.tgz#85296de64f9ed22be837a26c36ea6c2b9c1d930d"
+  integrity sha512-4whs8EYdm1eKuhBnF1LLfbLkV3Sk10tecuZ8AsJxhThmzDkgUKwQ6xV8GneYeSDpb3gss1CgSKQz4hsenp/z5A==
+  dependencies:
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-validator-option" "^8.1.5"
+    "@babel/plugin-transform-react-display-name" "^8.1.5"
+    "@babel/plugin-transform-react-jsx" "^8.1.5"
+    "@babel/plugin-transform-react-jsx-development" "^8.1.5"
+    "@babel/plugin-transform-react-pure-annotations" "^8.1.5"
 
 "@babel/preset-typescript@^7.16.0", "@babel/preset-typescript@^7.21.0":
   version "7.29.7"
@@ -1691,10 +1691,10 @@
   resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-5.3.0.tgz#fd0dcdaa0c6ef3a1621253ea702db933ca1b573a"
   integrity sha512-BapRJOWYP+LZ21zp+wBQjfpPYKRoxc4LspJ/RLuI+HSMBD5u/X4O+ESDrSvEqDSy0rAl7GwBJ+09mdc16cVQ1Q==
 
-"@fontsource/sora@^5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/sora/-/sora-5.3.0.tgz#13bbc152d4a18d7531b6fbe4b3dfa6927f793c42"
-  integrity sha512-SqW3OpKxxfKvxDLPlbdrWf2KooPfbd+W3jaYn483o+Y/JrmU87vjFPNptDqwP428c3vY+gnranLhjcbRaXB0Jw==
+"@fontsource/sora@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/sora/-/sora-6.0.0.tgz#2146c33f9ca9d28127f3f973ee8929bc53c22424"
+  integrity sha512-2ntCfZd/QhDbbXpzppuv2BSejn7tuy3a8fRKlCvm3OXvhVrJWEHXmsLMBNmsEzzJPUWrP7uV1FMHshPH3DGt9g==
 
 "@headlessui/react@^2.2.10":
   version "2.2.10"
