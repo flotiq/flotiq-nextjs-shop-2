@@ -10,7 +10,7 @@ const BestSellers = ({ products, additionalClass, headerText }) => (
     <div className={['w-full', ...additionalClass].join(' ')}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between">
-                <Header additionalClasses={['!text-xl md:!text-3xl !font-normal font-roboto !p-0']}>
+                <Header additionalClasses={['text-xl! md:text-3xl! font-normal! font-roboto p-0!']}>
                     {headerText}
                 </Header>
                 <Link

@@ -24,7 +24,7 @@ const ProductsPage = ({ products, bestsellers, pageContext }) => {
                 <div className="flex items-center justify-between">
                     <Header
                         additionalClasses={[
-                            '!text-xl md:!text-3xl !font-normal font-roboto !p-0',
+                            'text-xl! md:text-3xl! font-normal! font-roboto p-0!',
                         ]}
                     >
                         Category 1
@@ -37,7 +37,7 @@ const ProductsPage = ({ products, bestsellers, pageContext }) => {
                     page={pageContext.currentPage}
                     rounded="none"
                     variant="secondary"
-                    containerAdditionalClasses={['!mt-0 mb-10']}
+                    containerAdditionalClasses={['mt-0! mb-10']}
                     baseUrl="/products/"
                 />
             </div>

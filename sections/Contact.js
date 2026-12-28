@@ -3,6 +3,7 @@
 import React from 'react';
 import { Button, Header } from 'flotiq-components-react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const instagramSvgContent = 'M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.90'
     + '2 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 '
@@ -118,9 +119,9 @@ const Contact = ({
                 <div className="flex flex-col space-y-1 md:pl-24">
                     <p className="h-10 p-1 text-xl font-light">
                         Phone:
-                        <a href="/" className="font-normal ml-5">
+                        <Link href="/" className="font-normal ml-5">
                             {phoneNumber}
-                        </a>
+                        </Link>
                     </p>
                     <p className="h-10 p-1 text-xl font-light">
                         Address:
@@ -128,9 +129,9 @@ const Contact = ({
                     </p>
                     <p className="h-10 p-1 text-xl font-light">
                         Email:
-                        <a href="/" className="font-normal ml-5">
+                        <Link href="/" className="font-normal ml-5">
                             {emailAddress}
-                        </a>
+                        </Link>
                     </p>
                 </div>
             </div>
@@ -171,7 +172,7 @@ const Contact = ({
                 />
             </div>
             <div className="basis-full md:basis-1/2 bg-light-gray py-5 px-7 order-1 md:order-2">
-                <Header additionalClasses={['!font-light !text-4xl !p-0 mb-5']}>
+                <Header additionalClasses={['font-light! text-4xl! p-0! mb-5']}>
                     {formHeaderText}
                 </Header>
                 <form

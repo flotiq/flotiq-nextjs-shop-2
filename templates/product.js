@@ -37,13 +37,13 @@ const ProductTemplate = ({ product, pageContext }) => {
                     <div className="flex flex-col basis-full lg:basis-1/2 pl-0 lg:pl-12 pt-5 pb-10 bg-white">
                         <Header
                             additionalClasses={[
-                                'text-xl md:text-5xl !font-normal !pb-0',
+                                'text-xl md:text-5xl font-normal! pb-0!',
                             ]}
                         >
                             {product.name}
                         </Header>
                         <Header
-                            additionalClasses={['!font-light !p-0']}
+                            additionalClasses={['font-light! p-0!']}
                             level={2}
                         >
                             Category
@@ -54,7 +54,7 @@ const ProductTemplate = ({ product, pageContext }) => {
                         <div className="flex flex-col md:flex-row md:items-center md:space-x-16 mt-10">
                             <Header
                                 additionalClasses={[
-                                    'text-red !p-0 order-2 md:order-1 mt-3 md:mt-0',
+                                    'text-red p-0! order-2 md:order-1 mt-3 md:mt-0',
                                 ]}
                             >
                                 {`$${product.price}`}
@@ -104,7 +104,7 @@ const ProductTemplate = ({ product, pageContext }) => {
                             label="Add to cart"
                             rounded="none"
                             additionalClasses={[
-                                'bg-secondary justify-center w-fit mt-8 text-2xl font-light !px-24 snipcart-add-item',
+                                'bg-secondary justify-center w-fit mt-8 text-2xl font-light px-24! snipcart-add-item',
                             ]}
                             data-item-id={product.slug}
                             data-item-price={product.price}

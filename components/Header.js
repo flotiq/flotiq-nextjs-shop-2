@@ -12,7 +12,7 @@ const Header = () => (
                 <div className="max-w-7xl mx-auto py-1 md:py-6 px-4 sm:px-6 lg:px-8">
                     <div className="flex justify-between h-16">
                         <div className="w-full flex justify-center md:justify-between items-center">
-                            <Link href="/" className="flex-shrink-0 flex items-center">
+                            <Link href="/" className="shrink-0 flex items-center">
                                 <img
                                     className="block h-10 md:h-16 w-auto"
                                     src="/assets/planty-logo.svg"
@@ -48,7 +48,7 @@ const Header = () => (
                         <div className="hidden md:ml-14 md:flex md:items-center">
                             <button
                                 type="button"
-                                className="bg-white p-1 rounded-full text-secondary hover:text-gray focus:outline-none
+                                className="bg-white p-1 rounded-full text-secondary hover:text-gray focus:outline-hidden
                                 focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 relative"
                             >
                                 <span className="sr-only">View notifications</span>
@@ -99,8 +99,9 @@ const Header = () => (
                         </Disclosure.Button>
                         <button
                             type="button"
-                            className="ml-2 bg-white p-1 rounded-full text-secondary hover:text-gray focus:outline-none
-                                focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 snipcart-checkout"
+                            className="ml-2 bg-white p-1 rounded-full text-secondary hover:text-gray
+                                focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500
+                                snipcart-checkout"
                         >
                             <span className="sr-only">View notifications</span>
                             <ShoppingBagIcon className="h-6 w-6" aria-hidden="true" />

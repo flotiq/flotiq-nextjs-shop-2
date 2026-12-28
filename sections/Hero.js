@@ -20,11 +20,11 @@ const Hero = ({ heroImage, headerText, paragraphText, buttonLabel }) => {
                 w-full lg:basis-6/12 order-2 lg:order-1 lg:min-h-1/2vh "
                 >
                     <Header
-                        additionalClasses={['!font-thin !text-5xl md:!text-6xl lg:!text-7xl font-roboto']}
+                        additionalClasses={['font-thin! text-5xl! md:text-6xl! lg:text-7xl! font-roboto']}
                     >
                         {headerText}
                     </Header>
-                    <Paragraph additionalClasses={['w-full lg:w-1/2 !font-thin !text-2xl lg:mt-5']}>
+                    <Paragraph additionalClasses={['w-full lg:w-1/2 font-thin! text-2xl! lg:mt-5']}>
                         {paragraphText}
                     </Paragraph>
                     <Button
@@ -33,7 +33,7 @@ const Hero = ({ heroImage, headerText, paragraphText, buttonLabel }) => {
                         rounded="none"
                         size="md"
                         variant="info"
-                        additionalClasses={['!text-white !font-light !text-2xl !bg-secondary mt-8 hover:opacity-80']}
+                        additionalClasses={['text-white! font-light! text-2xl! bg-secondary! mt-8 hover:opacity-80']}
                     />
                 </div>
                 <div
